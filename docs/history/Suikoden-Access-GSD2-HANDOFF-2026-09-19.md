@@ -312,7 +312,7 @@ match, and sanity-checking the camp). Ask for one for any new map.
 
 ## 8. Environment, build, keys
 
-Game path: `E:\SteamLibrary\steamapps\common\Suikoden I and II HD Remaster`
+Game path: the folder set as `<GamePath>` in `SuikodenAccess.csproj`
 
 ```
 dotnet build

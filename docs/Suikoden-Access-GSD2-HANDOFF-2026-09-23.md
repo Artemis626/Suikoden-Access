@@ -303,11 +303,11 @@ Ground truth lives **only** in the game folder and a fresh `O` on the same map
 **overwrites it**. Preserved copies, outside the game folder and outside the repo:
 
 ```
-Desktop\Suikoden-Access-groundtruth\2026-09-21\               camp 558w/90b, barracks 156w/46b, + collision dumps
-Desktop\Suikoden-Access-groundtruth\2026-09-21-v59-session\   camp 208w/18b, first slide + NPC data, + log
-Desktop\Suikoden-Access-groundtruth\2026-09-23-v62-session\   camp 334w/54b, first entity annotation, + log
-Desktop\Suikoden-Access-groundtruth\2026-09-28-v64-session-NO-DUMP\   log only - O was never pressed; not scoreable
-Desktop\Suikoden-Access-groundtruth\2026-09-28-v64-session\   camp 964w/218b, all 12 otyp=4 sized, fine=, + log
+Suikoden-Access-groundtruth\2026-09-21\               camp 558w/90b, barracks 156w/46b, + collision dumps
+Suikoden-Access-groundtruth\2026-09-21-v59-session\   camp 208w/18b, first slide + NPC data, + log
+Suikoden-Access-groundtruth\2026-09-23-v62-session\   camp 334w/54b, first entity annotation, + log
+Suikoden-Access-groundtruth\2026-09-28-v64-session-NO-DUMP\   log only - O was never pressed; not scoreable
+Suikoden-Access-groundtruth\2026-09-28-v64-session\   camp 964w/218b, all 12 otyp=4 sized, fine=, + log
 ```
 
 **Copy the dumps out after every session.** They must NOT go in the repo —
@@ -348,7 +348,7 @@ Desktop\Suikoden-Access-groundtruth\2026-09-28-v64-session\   camp 964w/218b, al
 
 ## 8. ENVIRONMENT, BUILD, KEYS
 
-Game path: `E:\SteamLibrary\steamapps\common\Suikoden I and II HD Remaster`
+Game path: the folder set as `<GamePath>` in `SuikodenAccess.csproj`
 
 ```
 dotnet build

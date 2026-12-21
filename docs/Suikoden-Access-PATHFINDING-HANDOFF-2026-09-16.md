@@ -371,7 +371,7 @@ labels or from a name the game itself displayed.
 
 ## 7. Environment, build and test loop
 
-Game path: `E:\SteamLibrary\steamapps\common\Suikoden I and II HD Remaster`
+Game path: the folder set as `<GamePath>` in `SuikodenAccess.csproj`
 
 ```powershell
 dotnet build

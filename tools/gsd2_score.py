@@ -27,7 +27,7 @@ Two scores, both about POSITIONS rather than fields (pathfinding handoff §0):
 
 Typical camp run, oldest first, newest (subject) last. ~ is expanded by the
 script, so the same line works in PowerShell and bash:
-    python tools/gsd2_score.py ~/Desktop/Suikoden-Access-groundtruth/2026-09-21 ~/Desktop/Suikoden-Access-groundtruth/2026-09-21-v59-session ~/Desktop/Suikoden-Access-groundtruth/2026-09-23-v62-session ~/Desktop/Suikoden-Access-groundtruth/<new-session-folder>
+    python tools/gsd2_score.py ~/Suikoden-Access-groundtruth/2026-09-21 ~/Suikoden-Access-groundtruth/2026-09-21-v59-session ~/Suikoden-Access-groundtruth/2026-09-23-v62-session ~/Suikoden-Access-groundtruth/<new-session-folder>
 """
 import re, io, os, sys, collections, itertools
 

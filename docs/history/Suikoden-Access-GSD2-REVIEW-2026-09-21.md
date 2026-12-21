@@ -16,7 +16,7 @@ extracted yet.
 
 **Ground truth is preserved.** §6 of the handoff asked for this and it had not
 been done. The four files are copied to
-`Desktop\Suikoden-Access-groundtruth\2026-09-21\`, outside both the game folder
+`Suikoden-Access-groundtruth\2026-09-21\`, outside both the game folder
 and the repo.
 
 ---
@@ -358,7 +358,7 @@ After one session on a map with both walls and NPCs:
 ## 7. RESULTS OF THE v59 MEASUREMENT BUILD — same day
 
 Run on the camp `a0v0m0`, 6286 frames, plugin v59 confirmed in the log. Dump and
-log preserved at `Desktop\Suikoden-Access-groundtruth\2026-09-21-v59-session\`.
+log preserved at `Suikoden-Access-groundtruth\2026-09-21-v59-session\`.
 No cap was hit on any set. Yield: 208 walked, 18 blocked, 60 slide, 77 NPC cells
 over 4 otyp, 120 oracle rows from two presses.
 

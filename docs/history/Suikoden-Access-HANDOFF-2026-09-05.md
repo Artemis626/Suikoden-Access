@@ -578,7 +578,7 @@ ASCII. Parts of the other decompiled files are UTF-16 — pipe through
 carry **signatures only, never method bodies**, so no question about what a game
 method *does* can be answered from them — only measured in play.
 
-Game path: `E:\SteamLibrary\steamapps\common\Suikoden I and II HD Remaster`.
+Game path: the folder set as `<GamePath>` in `SuikodenAccess.csproj`.
 
 ## 11. Files
 

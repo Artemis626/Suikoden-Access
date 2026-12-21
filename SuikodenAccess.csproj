@@ -10,7 +10,7 @@
 
     <!-- ***** EDIT THIS ONE LINE ***** -->
     <!-- Full path to your game folder: the one containing the .exe and the BepInEx folder. -->
-    <GamePath>E:\SteamLibrary\steamapps\common\Suikoden I and II HD Remaster</GamePath>
+    <GamePath>C:\Program Files (x86)\Steam\steamapps\common\Suikoden I and II HD Remaster</GamePath>
   </PropertyGroup>
 
   <ItemGroup>

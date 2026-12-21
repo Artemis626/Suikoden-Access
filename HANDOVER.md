@@ -171,7 +171,6 @@ reasoning:
 |---|---|
 | `Suikoden-Access-HANDOFF-2026-08-31.md`, `-09-03.md`, `-09-05.md` | Suikoden I navigation as it was built |
 | `Suikoden-Access-GSD2-COLLISION-2026-09-17.md`, `-GSD2-HANDOFF-2026-09-19.md`, `-GSD2-REVIEW-2026-09-21.md` | the Suikoden II collision search before it was solved |
-| `NEW-CHAT-PROMPT-suikoden2-pathfinding.md`, `NEW-CHAT-PROMPT-suikoden2-nav-2026-09-23.md` | kickoff prompts used for earlier AI sessions |
 
 The docs sometimes refer to `Suikoden-Access-STATUS.md` (milestones 1–2,
 dialogue and choices). It was never committed; `DialoguePatch.cs` and its
